@@ -1,0 +1,13 @@
+[
+  {
+    "id": 1,
+    "title": "Website Redesign",
+    "description": "Redesign company website",
+    "due_date": "2025-12-31",
+    "owner_id": 1,
+    "task_ids": [
+      1
+    ],
+    "contributor_ids": []
+  }
+]
